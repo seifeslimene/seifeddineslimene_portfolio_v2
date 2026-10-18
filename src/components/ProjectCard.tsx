@@ -29,47 +29,54 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
       </div>
       <div className='p-6'>
         <h3 className='text-xl font-semibold mb-2'>{project.title}</h3>
-        <p className='text-gray-600 dark:text-gray-300 mb-4'>
+        <p className='text-gray-600 dark:text-gray-300 mb-4 line-clamp-4'>
           {project.description}
         </p>
 
-        {/* USED TECH */}
-        <div className='flex flex-wrap gap-2 mb-4'>
-          {project.techStack.slice(0, 3).map((tech) => (
-            <span
-              key={tech}
-              className='px-3 py-1 text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-full'
-            >
-              {tech}
-            </span>
-          ))}
-          {project.techStack.length > 3 && (
-            <span className='px-3 py-1 text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-full'>
-              ...
-            </span>
-          )}
-        </div>
+        {project.techStack.length > 0 && (
+          <div className='flex flex-wrap gap-2 mb-4'>
+            {project.techStack.slice(0, 3).map((tech) => (
+              <span
+                key={tech}
+                className='px-3 py-1 text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-full'
+              >
+                {tech}
+              </span>
+            ))}
+            {project.techStack.length > 3 && (
+              <span className='px-3 py-1 text-sm bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 rounded-full'>
+                ...
+              </span>
+            )}
+          </div>
+        )}
 
-        {/* GitHub Link */}
-        <div className='flex gap-4'>
-          {project?.githubLink ? (
+        <div className='flex flex-wrap gap-4'>
+          {(project.githubLinks?.length
+            ? project.githubLinks
+            : project.githubLink
+              ? [{ label: 'Code', url: project.githubLink }]
+              : []
+          ).map((link) => (
             <a
-              href={project.githubLink}
+              key={link.url}
+              href={link.url}
               target='_blank'
               rel='noopener noreferrer'
+              onClick={(event) => event.stopPropagation()}
               className='flex items-center gap-2 px-3 text-blue-600 dark:text-blue-400 hover:text-green-700 dark:hover:text-green-300'
             >
               <Github className='w-4 h-4' />
-              Code
+              {link.label}
             </a>
-          ) : null}
-          {/* GitHub Link */}
+          ))}
 
           {project?.demoLink ? (
             <a
               href={project.demoLink}
               target='_blank'
               rel='noopener noreferrer'
+              onClick={(event) => event.stopPropagation()}
               className='flex items-center gap-2 px-3 text-blue-600 dark:text-blue-400 hover:text-green-700 dark:hover:text-green-300'
             >
               <Globe className='w-4 h-4' />

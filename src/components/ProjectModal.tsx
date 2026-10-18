@@ -83,41 +83,50 @@ export default function ProjectModal({
                 {project.longer_description}
               </p>
 
-              <h3 className='text-lg font-semibold mb-3'>Achievements/Tasks</h3>
-              <ul className='list-disc list-inside text-gray-600 dark:text-gray-300 space-y-2'>
-                {(project.achievements ?? []).map((task, index) => (
-                  <li key={index}>{task}</li>
-                ))}
-              </ul>
+              {(project.achievements ?? []).length > 0 && (
+                <>
+                  <h3 className='text-lg font-semibold mb-3'>Achievements/Tasks</h3>
+                  <ul className='list-disc list-inside text-gray-600 dark:text-gray-300 space-y-2'>
+                    {project.achievements.map((task, index) => (
+                      <li key={index}>{task}</li>
+                    ))}
+                  </ul>
+                </>
+              )}
             </div>
 
-            {/* Right Section */}
+            {(project.duration || (project.techStack ?? []).length > 0) && (
             <div className='w-auto bg-gray-100 dark:bg-gray-700 rounded-xl p-4 flex-shrink-0 self-start'>
-              <div className='mb-6'>
-                <h4 className='font-semibold mb-1 text-gray-700 dark:text-gray-200'>
-                  Duration
-                </h4>
-                <span className='inline-block px-4 py-2 text-sm bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg border border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-600'>
-                  {project.duration ?? 'N/A'}
-                </span>
-              </div>
-
-              <div>
-                <h4 className='font-semibold mb-2 text-gray-700 dark:text-gray-200'>
-                  Tools
-                </h4>
-                <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2'>
-                  {(project.techStack ?? []).map((tool, index) => (
-                    <span
-                      key={index}
-                      className='inline-block px-4 py-2 text-sm bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg border border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-600'
-                    >
-                      {tool}
-                    </span>
-                  ))}
+              {project.duration ? (
+                <div className='mb-6'>
+                  <h4 className='font-semibold mb-1 text-gray-700 dark:text-gray-200'>
+                    Duration
+                  </h4>
+                  <span className='inline-block px-4 py-2 text-sm bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg border border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-600'>
+                    {project.duration}
+                  </span>
                 </div>
-              </div>
+              ) : null}
+
+              {(project.techStack ?? []).length > 0 && (
+                <div>
+                  <h4 className='font-semibold mb-2 text-gray-700 dark:text-gray-200'>
+                    Tools
+                  </h4>
+                  <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2'>
+                    {project.techStack.map((tool, index) => (
+                      <span
+                        key={index}
+                        className='inline-block px-4 py-2 text-sm bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg border border-gray-300 dark:border-gray-600 hover:bg-gray-200 dark:hover:bg-gray-600'
+                      >
+                        {tool}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
+            )}
           </div>
         </div>
       </div>
