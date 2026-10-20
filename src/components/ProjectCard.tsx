@@ -80,7 +80,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
               className='flex items-center gap-2 px-3 text-blue-600 dark:text-blue-400 hover:text-green-700 dark:hover:text-green-300'
             >
               <Globe className='w-4 h-4' />
-              Demo
+              Visit
             </a>
           ) : null}
         </div>

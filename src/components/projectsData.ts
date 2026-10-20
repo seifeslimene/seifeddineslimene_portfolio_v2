@@ -131,7 +131,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://booking.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/booking_system_plugin_clone",
     "githubLinks": [
       {
@@ -416,7 +416,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://phonestore.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/react_phone_ecommerce",
     "githubLinks": [
       {
@@ -686,7 +686,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://vanilla.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/vanille_online_store",
     "githubLinks": [
       {

@@ -19,6 +19,7 @@ interface ProjectModalProps {
     position: string;
     longer_description: string;
     techStack: string[];
+    demoLink?: string;
   } | null;
 }
 
@@ -82,6 +83,16 @@ export default function ProjectModal({
               <p className='text-gray-600 dark:text-gray-300 mb-6'>
                 {project.longer_description}
               </p>
+              {project.demoLink ? (
+                <a
+                  href={project.demoLink}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='mb-6 inline-flex items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700'
+                >
+                  Visit
+                </a>
+              ) : null}
 
               {(project.achievements ?? []).length > 0 && (
                 <>
