@@ -34,7 +34,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://blogify.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/blogify",
     "githubLinks": [
       {
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://mosaic.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/mosaic",
     "githubLinks": [
       {
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://webshop.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/webshop",
     "githubLinks": [
       {
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Mobile",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://webshop-mobile.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/webshop_mobile_app",
     "githubLinks": [
       {
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://chattorro.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/chattorro",
     "githubLinks": [
       {
@@ -182,7 +182,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://devfinder.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/dev_finder/",
     "githubLinks": [
       {
@@ -206,7 +206,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://favourites.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/you_com_backend",
     "githubLinks": [
       {
@@ -232,7 +232,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://informatique.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/e_commerce_informatique_backend",
     "githubLinks": [
       {
@@ -260,7 +260,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://flexfarm.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/flex_farm_backend",
     "githubLinks": [
       {
@@ -296,7 +296,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://fusionsmart.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/fusion_smart_frontend",
     "githubLinks": [
       {
@@ -324,7 +324,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://herbal.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/ecommerce_green_back",
     "githubLinks": [
       {
@@ -356,7 +356,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://influenx.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/influen_x_backend",
     "githubLinks": [
       {
@@ -388,7 +388,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Mobile",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://ingiz.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/ingiz_mobile_app_back",
     "githubLinks": [
       {
@@ -439,7 +439,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://sales.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/sales_app_frontend_only",
     "githubLinks": [
       {
@@ -465,7 +465,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://seifshop.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/seif_shop_app",
     "githubLinks": [
       {
@@ -495,7 +495,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://seifstore.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/seif_store",
     "githubLinks": [
       {
@@ -522,7 +522,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://seoblog.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/seo_blog_back",
     "githubLinks": [
       {
@@ -549,7 +549,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Mobile",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://tunisia-gadgets.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/tunisia_gadgets_mobile_app_back",
     "githubLinks": [
       {
@@ -584,7 +584,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Mobile",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://tunisia-green.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/tunisia_green_ecommerce_mobile_app_backend",
     "githubLinks": [
       {
@@ -615,7 +615,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Mobile",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://tunisia-movies.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/tunisia_movies_mobile_app",
     "githubLinks": [
       {
@@ -639,7 +639,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://tunisia-social.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/tunisia_social_media",
     "githubLinks": [
       {
@@ -663,7 +663,7 @@ export const projects: Project[] = [
     "height": "400px",
     "category": "Websites",
     "techStack": [],
-    "demoLink": "",
+    "demoLink": "https://tunmart.seifeddineslimene.com",
     "githubLink": "https://github.com/seifeslimene/tunmart_tunisia",
     "githubLinks": [
       {
